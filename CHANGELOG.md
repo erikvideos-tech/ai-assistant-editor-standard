@@ -1,5 +1,10 @@
 # Changelog · The AI Assistant Editor Standard
 
+## Towards 0.3
+
+**26 December 2026**
+- Open question 1 now names selection as well as cuts: choosing which answers to use can misrepresent someone even when every word is real. Iain Anderson raised the point. No rule has changed since 0.2.
+
 ## 0.2 · 16 December 2026
 
 Rules 1 to 8 keep their numbers, so assessments and articles that cite them still match.

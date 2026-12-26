@@ -149,7 +149,7 @@ In documentary and news, a join like that puts words in someone's mouth, and can
 
 These are gaps I already know about. They aren't rules yet because I don't know the right wording. Tell me how you'd write them.
 
-1. **Ask before joining, and cuts that change the meaning.** 6.4 makes the tool mark every join. For news and documentary, should it also ask before making one? And a join is only one way to change what someone meant: leaving out a "not", or the second half of a sentence, can do it too. Should the tool flag cuts that change what a sentence says, or is that the editor's judgement alone?
+1. **Cuts and selections that change the meaning.** 6.4 makes the tool mark every join. For news and documentary, should it also ask before making one? And a join is only one way to change what someone meant: leaving out a "not", or the second half of a sentence, can do it too. So can selection alone: use only the guilty-sounding answer out of three honest ones, and every word is real but the person is still misrepresented. Should the tool say when what it cut or left out changes what someone meant, and how would you test that? Or is it the editor's judgement alone?
 2. **Training and retention.** R4 says what leaves the editor's machine. Should the standard also require the tool to say whether that data is used to train models, and how long it is kept?
 3. **Sync.** Syncing cameras and separate audio is core assistant-editor work. Should the tool say how it synced each clip (waveform, timecode, slate) and flag the ones it isn't sure of?
 4. **Reasons that can be checked.** An AI's reason can sound right and still be wrong. Should each reason point at something the editor can verify, such as a timecode or a line of the transcript?
