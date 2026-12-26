@@ -4,6 +4,7 @@
 
 **26 December 2026**
 - Open question 1 now names selection as well as cuts: choosing which answers to use can misrepresent someone even when every word is real. Iain Anderson raised the point. No rule has changed since 0.2.
+- The Disclosure section now says how the text is drafted. No rule has changed.
 
 ## 0.2 · 16 December 2026
 

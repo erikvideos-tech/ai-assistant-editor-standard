@@ -185,6 +185,8 @@ The text of this standard is released under **Creative Commons Attribution 4.0 (
 
 I make Cutler, a tool this standard covers. Cutler's own self-assessment is in `assessments/cutler.md`, and it doesn't meet every rule yet. The rules describe outcomes for the editor, not how any tool should be built, so any tool can meet them its own way.
 
+Claude, an AI model, drafted the text of this standard from my instructions. I reviewed each draft, changed it and decided what went in. The proposals credited in the changelog came from the editors named there.
+
 ---
 
 *Erik Lindgren · editor · Cascais, Portugal · erik@miracontents.com*
